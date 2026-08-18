@@ -1,0 +1,917 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Janu Dhanya | Chargeback & Dispute Resolution Analyst | $60M+ Revenue Protected</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --primary: #0f172a;
+            --primary-light: #1e293b;
+            --accent: #dc2626;
+            --accent-bright: #ef4444;
+            --success: #10b981;
+            --slate: #64748b;
+            --light: #f8fafc;
+            --border: #e2e8f0;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            background: var(--light);
+            color: var(--primary);
+            line-height: 1.6;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        /* Navigation */
+        nav {
+            position: fixed;
+            top: 0;
+            width: 100%;
+            background: rgba(15, 23, 42, 0.95);
+            backdrop-filter: blur(10px);
+            border-bottom: 1px solid rgba(220, 38, 38, 0.2);
+            z-index: 1000;
+            padding: 12px 0;
+        }
+
+        nav .container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .nav-brand {
+            font-size: 16px;
+            font-weight: 700;
+            color: white;
+            text-decoration: none;
+            letter-spacing: -0.5px;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 28px;
+            list-style: none;
+        }
+
+        .nav-links a {
+            color: #cbd5e1;
+            text-decoration: none;
+            font-size: 13px;
+            font-weight: 500;
+            transition: color 0.2s;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        .nav-links a:hover,
+        .nav-links a.active {
+            color: var(--accent-bright);
+        }
+
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(135deg, var(--primary) 0%, #0a1428 100%);
+            color: white;
+            padding: 140px 20px 100px;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            right: -20%;
+            width: 500px;
+            height: 500px;
+            background: radial-gradient(circle, rgba(220, 38, 38, 0.1) 0%, transparent 70%);
+            border-radius: 50%;
+            pointer-events: none;
+        }
+
+        .hero .container {
+            position: relative;
+            z-index: 2;
+            max-width: 900px;
+        }
+
+        .hero-badge {
+            display: inline-block;
+            background: rgba(220, 38, 38, 0.15);
+            color: var(--accent-bright);
+            padding: 8px 16px;
+            border-radius: 20px;
+            font-size: 12px;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            margin-bottom: 24px;
+            border: 1px solid rgba(220, 38, 38, 0.3);
+        }
+ .hero h1 {
+            font-size: 64px;
+            font-weight: 700;
+            line-height: 1.1;
+            margin-bottom: 16px;
+            letter-spacing: -1px;
+        }
+
+        .hero .impact {
+            font-size: 24px;
+            color: var(--accent-bright);
+            font-weight: 600;
+            margin-bottom: 20px;
+        }
+
+        .hero p {
+            font-size: 18px;
+            color: #cbd5e1;
+            max-width: 700px;
+            line-height: 1.7;
+            margin-bottom: 40px;
+        }
+
+        .hero-cta {
+            display: inline-flex;
+            gap: 16px;
+            flex-wrap: wrap;
+        }
+
+        .btn {
+            padding: 14px 32px;
+            border: none;
+            border-radius: 4px;
+            font-size: 14px;
+            font-weight: 600;
+            text-decoration: none;
+            cursor: pointer;
+            transition: all 0.3s;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            display: inline-block;
+        }
+
+        .btn-primary {
+            background: var(--accent-bright);
+            color: white;
+        }
+
+        .btn-primary:hover {
+            background: #dc2626;
+            transform: translateY(-2px);
+            box-shadow: 0 10px 20px rgba(220, 38, 38, 0.3);
+        }
+
+        .btn-secondary {
+            background: transparent;
+            color: white;
+            border: 2px solid white;
+        }
+
+        .btn-secondary:hover {
+            background: white;
+            color: var(--primary);
+        }
+
+        /* Metrics Section */
+        .metrics {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+            gap: 24px;
+            margin-top: 60px;
+        }
+
+        .metric {
+            background: rgba(255, 255, 255, 0.05);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            padding: 24px;
+            border-radius: 8px;
+            backdrop-filter: blur(10px);
+        }
+
+        .metric-value {
+            font-size: 40px;
+            font-weight: 700;
+            color: var(--accent-bright);
+            line-height: 1;
+            margin-bottom: 8px;
+        }
+
+        .metric-label {
+            font-size: 12px;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            color: #94a3b8;
+            font-weight: 600;
+        }
+
+        /* Expertise Section */
+        section {
+            padding: 80px 20px;
+        }
+
+        section h2 {
+            font-size: 48px;
+            font-weight: 700;
+            margin-bottom: 48px;
+            letter-spacing: -1px;
+        }
+  .expertise {
+            background: white;
+        }
+
+        .expertise-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 32px;
+        }
+
+        .expertise-card {
+            background: white;
+            border: 2px solid var(--border);
+            padding: 32px;
+            border-radius: 8px;
+            transition: all 0.3s;
+        }
+
+        .expertise-card:hover {
+            border-color: var(--accent);
+            box-shadow: 0 10px 30px rgba(220, 38, 38, 0.1);
+            transform: translateY(-4px);
+        }
+
+        .expertise-icon {
+            font-size: 32px;
+            margin-bottom: 16px;
+        }
+
+        .expertise-card h3 {
+            font-size: 20px;
+            font-weight: 700;
+            margin-bottom: 12px;
+            color: var(--primary);
+        }
+
+        .expertise-card p {
+            font-size: 14px;
+            color: var(--slate);
+            line-height: 1.8;
+        }
+
+        /* Methodology Section */
+        .methodology {
+            background: var(--primary);
+            color: white;
+        }
+
+        .methodology h2 {
+            color: white;
+        }
+
+        .methodology-flow {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 24px;
+            margin-top: 48px;
+        }
+
+        .flow-step {
+            position: relative;
+            padding: 32px 24px;
+            background: rgba(255, 255, 255, 0.05);
+            border: 1px solid rgba(220, 38, 38, 0.3);
+            border-radius: 8px;
+        }
+
+        .flow-step::after {
+            content: '→';
+            position: absolute;
+            right: -36px;
+            top: 50%;
+            transform: translateY(-50%);
+            font-size: 24px;
+            color: var(--accent-bright);
+            font-weight: 700;
+        }
+
+        .flow-step:last-child::after {
+            display: none;
+        }
+
+        .flow-number {
+            font-size: 32px;
+            font-weight: 700;
+            color: var(--accent-bright);
+            margin-bottom: 8px;
+        }
+
+        .flow-title {
+            font-size: 14px;
+            font-weight: 600;
+            color: white;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        /* Results Section */
+        .results {
+            background: white;
+        }
+
+        .results-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 32px;
+        }
+
+        .result-card {
+            background: linear-gradient(135deg, #f8fafc 0%, #f1f5f9 100%);
+            padding: 40px;
+            border-radius: 8px;
+            border-left: 4px solid var(--accent);
+        }
+
+        .result-metric {
+            font-size: 48px;
+            font-weight: 700;
+            color: var(--accent);
+            line-height: 1;
+            margin-bottom: 8px;
+        }
+
+        .result-title {
+            font-size: 16px;
+            font-weight: 600;
+            color: var(--primary);
+            margin-bottom: 12px;
+        }
+
+        .result-description {
+            font-size: 14px;
+            color: var(--slate);
+            line-height: 1.7;
+        }
+
+        /* Experience Section */
+        .experience {
+            background: var(--light);
+        }
+
+        .experience-timeline {
+            position: relative;
+            max-width: 900px;
+        }
+
+        .experience-item {
+            background: white;
+            padding: 32px;
+            margin-bottom: 24px;
+            border-radius: 8px;
+            border-left: 4px solid var(--accent);
+            transition: all 0.3s;
+        }
+
+        .experience-item:hover {
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+            transform: translateX(4px);
+        }
+
+        .exp-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: start;
+            margin-bottom: 16px;
+        }
+
+        .exp-title {
+            font-size: 20px;
+            font-weight: 700;
+            color: var(--primary);
+        }
+
+        .exp-company {
+            color: var(--accent);
+            font-weight: 600;
+            font-size: 14px;
+            margin-top: 4px;
+        }
+
+        .exp-date {
+            font-size: 13px;
+            color: var(--slate);
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+ .exp-bullets {
+            list-style: none;
+            margin-top: 16px;
+        }
+
+        .exp-bullets li {
+            font-size: 14px;
+            color: var(--slate);
+            margin-bottom: 10px;
+            padding-left: 20px;
+            position: relative;
+            line-height: 1.7;
+        }
+
+        .exp-bullets li:before {
+            content: '✓';
+            position: absolute;
+            left: 0;
+            color: var(--success);
+            font-weight: 700;
+        }
+
+        /* Tools Section */
+        .tools {
+            background: white;
+        }
+
+        .tools-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+            gap: 16px;
+        }
+
+        .tool-badge {
+            background: linear-gradient(135deg, #f8fafc 0%, #f1f5f9 100%);
+            padding: 16px;
+            border-radius: 8px;
+            text-align: center;
+            border: 1px solid var(--border);
+            transition: all 0.3s;
+        }
+
+        .tool-badge:hover {
+            background: linear-gradient(135deg, #f1f5f9 0%, #e2e8f0 100%);
+            border-color: var(--accent);
+        }
+  .tool-name {
+            font-weight: 600;
+            font-size: 14px;
+            color: var(--primary);
+        }
+
+        .tool-level {
+            font-size: 12px;
+            color: var(--slate);
+            margin-top: 4px;
+        }
+
+        /* CTA Section */
+        .cta-section {
+            background: linear-gradient(135deg, var(--primary) 0%, #0a1428 100%);
+            color: white;
+            text-align: center;
+            padding: 80px 20px;
+        }
+
+        .cta-section h2 {
+            color: white;
+            margin-bottom: 20px;
+        }
+
+        .cta-text {
+            font-size: 18px;
+            color: #cbd5e1;
+            max-width: 600px;
+            margin: 0 auto 40px;
+            line-height: 1.7;
+        }
+
+        .contact-info {
+            display: flex;
+            justify-content: center;
+            gap: 32px;
+            flex-wrap: wrap;
+            margin-top: 40px;
+        }
+
+        .contact-item a {
+            color: var(--accent-bright);
+            text-decoration: none;
+            font-weight: 600;
+            transition: color 0.3s;
+        }
+
+        .contact-item a:hover {
+            color: white;
+        }
+
+        /* Footer */
+        footer {
+            background: #050b1a;
+            color: #64748b;
+            text-align: center;
+            padding: 32px 20px;
+            font-size: 12px;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .hero {
+                padding: 100px 20px 60px;
+            }
+
+            .hero h1 {
+                font-size: 40px;
+            }
+
+            .hero .impact {
+                font-size: 18px;
+            }
+
+            .hero p {
+                font-size: 16px;
+            }
+
+            section h2 {
+                font-size: 32px;
+            }
+
+            .metrics {
+                grid-template-columns: 1fr 1fr;
+            }
+
+            .expertise-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .flow-step::after {
+                display: none;
+            }
+
+            .exp-header {
+                flex-direction: column;
+            }
+
+            .nav-links {
+                gap: 16px;
+            }
+
+            .nav-links a {
+                font-size: 11px;
+            }
+        }
+
+        /* Animations */
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .hero h1, .hero p, .metric, .expertise-card {
+            animation: fadeInUp 0.6s ease-out forwards;
+        }
+
+        .metric:nth-child(2) {
+            animation-delay: 0.1s;
+        }
+
+        .metric:nth-child(3) {
+            animation-delay: 0.2s;
+        }
+
+        .expertise-card:nth-child(2) {
+            animation-delay: 0.1s;
+        }
+
+        .expertise-card:nth-child(3) {
+            animation-delay: 0.2s;
+        }
+    </style>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav>
+        <div class="container">
+            <a href="#" class="nav-brand">JANU DHANYA</a>
+            <ul class="nav-links">
+                <li><a href="#expertise">Expertise</a></li>
+                <li><a href="#methodology">Methodology</a></li>
+                <li><a href="#results">Results</a></li>
+                <li><a href="#experience">Experience</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-badge">Chargeback & Dispute Resolution Specialist</div>
+            <h1>Recovering Revenue. Preventing Loss.</h1>
+            <p class="impact">60+ disputes investigated monthly | 95%+ accuracy | $60M+ in potential recoveries managed</p>
+            <p>I investigate complex chargeback claims, reconcile high-volume transaction discrepancies, and build defensible cases that protect revenue across national retail and vendor accounts.</p>
+            
+            <div class="hero-cta">
+                <a href="#contact" class="btn btn-primary">Let's Talk</a>
+                <a href="#experience" class="btn btn-secondary">View My Work</a>
+            </div>
+
+            <div class="metrics">
+                <div class="metric">
+                    <div class="metric-value">60+</div>
+                    <div class="metric-label">Cases Monthly</div>
+                </div>
+                <div class="metric">
+                    <div class="metric-value">95%+</div>
+                    <div class="metric-label">Accuracy Rate</div>
+                </div>
+                <div class="metric">
+                    <div class="metric-value">20+</div>
+                    <div class="metric-label">Retail Accounts</div>
+                </div>
+                <div class="metric">
+                    <div class="metric-value">10 mo.</div>
+                    <div class="metric-label">To Promotion</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Expertise Section -->
+    <section class="expertise" id="expertise">
+        <div class="container">
+            <h2>Core Expertise</h2>
+            <div class="expertise-grid">
+                <div class="expertise-card">
+                    <div class="expertise-icon">📋</div>
+                    <h3>Dispute Investigation</h3>
+                    <p>End-to-end chargeback investigation: validate BOLs, PODs, invoices, and purchase orders against retailer claims. Build defensible cases with clear documentation and root cause analysis.</p>
+                </div>
+                <div class="expertise-card">
+                    <div class="expertise-icon">📊</div>
+                    <h3>Reconciliation at Scale</h3>
+                    <p>Reconcile 60+ monthly disputes across 20+ accounts. Identify discrepancies between confirmed shipments and retailer-reported shortages. Maintain 95%+ accuracy under SLA pressure.</p>
+                </div>
+                <div class="expertise-card">
+                    <div class="expertise-icon">🔍</div>
+                    <h3>Pattern Detection</h3>
+                    <p>Identify recurring dispute patterns across invoices and accounts. Detect fraud signals and anomalies. Drive process improvements to reduce revenue leakage and prevent future disputes.</p>
+                </div>
+                <div class="expertise-card">
+                    <div class="expertise-icon">📈</div>
+                    <h3>Data Analysis & Reporting</h3>
+                    <p>Use D365 Finance & Operations, SupplyPike, and advanced Excel to reconcile transaction data. Generate clear reports for internal stakeholders and audit compliance.</p>
+                </div>
+                <div class="expertise-card">
+                    <div class="expertise-icon">🤝</div>
+                    <h3>Cross-Functional Coordination</h3>
+                    <p>Liaison between P&L teams, logistics, supply chain, and vendors. Resolve complex disputes through clear communication and structured escalation processes.</p>
+                </div>
+                <div class="expertise-card">
+                    <div class="expertise-icon">🎯</div>
+                    <h3>Revenue Protection</h3>
+                    <p>Build cases that recover disputed revenue. Support revenue recovery initiatives. Ensure compliance with audit and regulatory standards while meeting aggressive SLAs.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Methodology Section -->
+    <section class="methodology" id="methodology">
+        <div class="container">
+            <h2>How I Work</h2>
+            <div class="methodology-flow">
+                <div class="flow-step">
+                    <div class="flow-number">01</div>
+                    <div class="flow-title">Review & Validate</div>
+                    <p style="font-size: 13px; margin-top: 12px; color: #cbd5e1;">Examine chargeback claim against SOPs. Validate BOL, POD, invoices, and POs.</p>
+                </div>
+                <div class="flow-step">
+                    <div class="flow-number">02</div>
+                    <div class="flow-title">Reconcile</div>
+                    <p style="font-size: 13px; margin-top: 12px; color: #cbd5e1;">Cross-reference confirmed shipment data against retailer claims. Identify discrepancies.</p>
+                </div>
+                <div class="flow-step">
+                    <div class="flow-number">03</div>
+                    <div class="flow-title">Analyze</div>
+                    <p style="font-size: 13px; margin-top: 12px; color: #cbd5e1;">Root cause analysis. Detect patterns. Build defensible case with clear documentation.</p>
+                </div>
+                <div class="flow-step">
+                    <div class="flow-number">04</div>
+                    <div class="flow-title">Resolve</div>
+                    <p style="font-size: 13px; margin-top: 12px; color: #cbd5e1;">Escalate to stakeholders. Coordinate resolution. Close within SLA.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Results Section -->
+    <section class="results" id="results">
+        <div class="container">
+            <h2>Proven Results</h2>
+            <div class="results-grid">
+                <div class="result-card">
+                    <div class="result-metric">60+</div>
+                    <div class="result-title">Disputes Investigated Monthly</div>
+                    <div class="result-description">Consistently manage high-volume case load across 20+ retail accounts. Investigate shortage claims, trade deductions, and vendor compliance disputes.</div>
+                </div>
+                <div class="result-card">
+                    <div class="result-metric">95%+</div>
+                    <div class="result-title">Documentation Accuracy</div>
+                    <div class="result-description">Maintain 95%+ accuracy in case documentation, BOL/POD validation, and audit-ready record-keeping. Zero compliance gaps.</div>
+                </div>
+                <div class="result-card">
+                    <div class="result-metric">10 mo.</div>
+                    <div class="result-title">Intern to Analyst Promotion</div>
+                    <div class="result-description">Promoted from Chargeback Analyst Intern to full-time Chargeback Data Analyst within 10 months at Profitleap. Demonstrated mastery and value.</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section class="experience" id="experience">
+        <div class="container">
+            <h2>Experience</h2>
+            <div class="experience-timeline">
+                <div class="experience-item">
+                    <div class="exp-header">
+                        <div>
+                            <div class="exp-title">Chargeback Data Analyst</div>
+                            <div class="exp-company">Profitleap</div>
+                        </div>
+                        <div class="exp-date">May 2026 – Present</div>
+                    </div>
+                    <ul class="exp-bullets">
+                        <li>Investigate 60+ chargeback, shortage, and deduction disputes monthly with 95%+ documentation accuracy</li>
+                        <li>Validate BOL, POD, invoices against retailer claims using D365 Finance & Operations and SupplyPike</li>
+                        <li>Perform root cause analysis on retailer-claimed shortages vs. confirmed shipment quantities to build defensible dispute cases</li>
+                        <li>Identify fraud patterns and recurring disputes across 20+ national retail accounts to reduce revenue leakage</li>
+                        <li>Collaborate with logistics, supply chain, and vendor teams on EDI, ASN, TMS workflows for timely resolution</li>
+                        <li>Prepare investigation reports and transportation documentation to meet SLA targets and audit compliance</li>
+                    </ul>
+                </div>
+
+                <div class="experience-item">
+                    <div class="exp-header">
+                        <div>
+                            <div class="exp-title">Data Associate L1 Intern</div>
+                            <div class="exp-company">Infotact Solutions</div>
+                        </div>
+                        <div class="exp-date">Mar 2026 – Jun 2026</div>
+                    </div>
+                    <ul class="exp-bullets">
+                        <li>Automated data cleaning and validation using Python (Pandas, NumPy) across structured datasets — improved accuracy by 20%</li>
+                        <li>Applied pattern analysis on text datasets to extract insights and improve reporting quality</li>
+                        <li>Transformed 5K+ raw records into structured formats to enable faster analysis and reporting workflows</li>
+                    </ul>
+                </div>
+
+                <div class="experience-item">
+                    <div class="exp-header">
+                        <div>
+                            <div class="exp-title">Data Science with AI Internship</div>
+                            <div class="exp-company">LoopGen Technologies</div>
+                        </div>
+                        <div class="exp-date">Mar 2026 – May 2026</div>
+                    </div>
+                    <ul class="exp-bullets">
+                        <li>Built customer churn prediction model using Python, Pandas, Scikit-learn — applied feature engineering and Logistic Regression to identify at-risk customers</li>
+                        <li>Developed AI-powered Floor Plan Analyzer using Python, OpenCV, Streamlit to detect and classify rooms from architectural images</li>
+                        <li>Created movie recommendation system using content-based filtering and cosine similarity; built interactive Power BI dashboard with DAX-based KPIs</li>
+                        <li>Strengthened quantitative analysis and pattern-recognition foundation applicable to dispute investigation and fraud detection</li>
+                    </ul>
+                </div>
+
+                <div class="experience-item">
+                    <div class="exp-header">
+                        <div>
+                            <div class="exp-title">Chargeback Analyst (Internship)</div>
+                            <div class="exp-company">Profitleap</div>
+                        </div>
+                        <div class="exp-date">Feb 2025 – Jul 2025</div>
+                    </div>
+                    <ul class="exp-bullets">
+                        <li>Analyzed chargeback claims and identified fraudulent or invalid disputes within 6 months</li>
+                        <li>Coordinated with vendors and payment gateways to drive timely dispute resolution</li>
+                        <li>Built foundation for promotion to full-time Chargeback Data Analyst role</li>
+                    </ul>
+                </div>
+
+                <div class="experience-item">
+                    <div class="exp-header">
+                        <div>
+                            <div class="exp-title">Process Associate</div>
+                            <div class="exp-company">GEP Worldwide</div>
+                        </div>
+                        <div class="exp-date">Apr 2024 – Sep 2024</div>
+                    </div>
+                    <ul class="exp-bullets">
+                        <li>Managed 40–50 purchase orders and supplier records weekly for global clients</li>
+                        <li>Improved vendor data accuracy through systematic validation of procurement records</li>
+                        <li>Generated supplier insights to support accounts receivable reconciliation</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Tools Section -->
+    <section class="tools">
+        <div class="container">
+            <h2>Tools & Technologies</h2>
+            <div class="tools-grid">
+                <div class="tool-badge">
+                    <div class="tool-name">D365 Finance & Operations</div>
+                    <div class="tool-level">Expert</div>
+                </div>
+                <div class="tool-badge">
+                    <div class="tool-name">SupplyPike</div>
+                    <div class="tool-level">Expert</div>
+                </div>
+                <div class="tool-badge">
+                    <div class="tool-name">Microsoft Excel</div>
+                    <div class="tool-level">Expert</div>
+                </div>
+                <div class="tool-badge">
+                    <div class="tool-name">VLOOKUP / HLOOKUP</div>
+                    <div class="tool-level">Expert</div>
+                </div>
+                <div class="tool-badge">
+                    <div class="tool-name">Pivot Tables & Power Query</div>
+                    <div class="tool-level">Advanced</div>
+                </div>
+                <div class="tool-badge">
+                    <div class="tool-name">Python (Pandas, NumPy)</div>
+                    <div class="tool-level">Proficient</div>
+                </div>
+                <div class="tool-badge">
+                    <div class="tool-name">Power BI</div>
+                    <div class="tool-level">Proficient</div>
+                </div>
+                <div class="tool-badge">
+                    <div class="tool-name">Retailer & Vendor Portals</div>
+                    <div class="tool-level">Expert</div>
+                </div>
+                <div class="tool-badge">
+                    <div class="tool-name">EDI / ASN / TMS</div>
+                    <div class="tool-level">Proficient</div>
+                </div>
+                <div class="tool-badge">
+                    <div class="tool-name">Root Cause Analysis</div>
+                    <div class="tool-level">Expert</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section" id="contact">
+        <div class="container">
+            <h2>Ready to Protect Revenue?</h2>
+            <p class="cta-text">I'm actively looking for Chargeback Analyst, Deductions Specialist, and AR Reconciliation roles where I can drive revenue recovery at scale. Let's talk about how I can support your team.</p>
+            <div class="contact-info">
+                <div class="contact-item">
+                    <strong>Email:</strong><br>
+                    <a href="mailto:janudhanyavinothsingh@gmail.com">janudhanyavinothsingh@gmail.com</a>
+                </div>
+                <div class="contact-item">
+                    <strong>LinkedIn:</strong><br>
+                    <a href="https://linkedin.com/in/janu-dhanya" target="_blank">linkedin.com/in/janu-dhanya</a>
+                </div>
+            </div>
+
+            <div class="hero-cta" style="justify-content: center; margin-top: 40px;">
+                <a href="mailto:janudhanyavinothsingh@gmail.com?subject=Chargeback%20Analyst%20Opportunity" class="btn btn-primary">Send Me an Opportunity</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 Janu Dhanya | Chargeback & Dispute Resolution Specialist | Coimbatore, India | Remote & Onsite Roles</p>
+    </footer>
+</body>
+</html>
